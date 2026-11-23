@@ -1,10 +1,15 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Setthanat Kladee :smiley:
 ========================================================================================================================================
 
-Software and Knowledge Engineering Student (Graduated)
+Software Engineer | AI Enthusiast
 ------------------------------------------------------------------------
+I'm currently studying for an MSc in Applied Artificial Intelligence at the University of Warwick. Before that, I spent about 3 years working as a software engineer in fintech, banking, and blockchain.
 
-I've been learning code for 4 years, I started with python right now I familiar with JavaScript and python. For frontend I love to learn and implement react project, I'm also familiar with solidity. For database, I learn both relationship and non-relationship database even I'm not expert with it but I can apply it in my project. Currently I'm studying in cloud, microservice and AWS. Right now I'm lookin for a full-time job in position that related to the software engineer. I love to learn new thing and keep improve myself.
+Most recently, I was a Software Engineer at Omise, building and maintaining payment systems for merchants around the world. I helped roll out three major payment features, kept our systems in line with card brand requirements, and supported 50,000+ monthly transactions.
+
+Before Omise, I was an Application Developer at IBM, where I built backend APIs for a Gen-AI document search application. Users could enter a keyword and the AI would return the related documents and information. At IBM I also built APIs for a corporate banking onboarding system using Java Spring Boot and SQL, wrote JUnit tests, ran performance tests with JMeter, and investigated production issues with Kibana. I started my career with a blockchain internship at Bitkub, building tools with React and TypeScript.
+
+With my background in production engineering, I want to build AI systems that work reliably in real products.
 
 * 🌍  I'm based in Nonthaburi
 * ✉️  You can contact me at [setthanatkladee@gmail.com](mailto:setthanatkladee@gmail.com)
